@@ -19,7 +19,7 @@ from hyperliquid_api import HyperliquidAPI
 load_dotenv()
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "1045035429"))
 POLL_SECONDS = max(10, int(os.getenv("POLL_SECONDS", "20")))
 CONSENSUS_WINDOW_MINUTES = max(1, int(os.getenv("CONSENSUS_WINDOW_MINUTES", "15")))
 CONSENSUS_MIN_WALLETS = max(2, int(os.getenv("CONSENSUS_MIN_WALLETS", "2")))
